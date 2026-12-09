@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>We Share the Same Ground</title>
+<meta name="description" content="We Share the Same Ground: From Coal to Data Centers. A Northeastern Pennsylvania Story of Governance and Values, by Frank Sindaco. Coming soon.">
+<meta name="theme-color" content="#0e141c">
+<meta property="og:title" content="We Share the Same Ground">
+<meta property="og:description" content="From Coal to Data Centers: A Northeastern Pennsylvania Story of Governance and Values, by Frank Sindaco. Coming soon.">
+<meta property="og:type" content="book">
+<meta property="og:url" content="https://thesameground.com/">
+<meta property="og:image" content="https://thesameground.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://thesameground.com/">
+<link rel="preload" href="fonts/crimson-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Crimson Pro"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/crimson-pro-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Crimson Pro"; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/crimson-pro-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Crimson Pro"; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/crimson-pro-latin-600-normal.woff2) format("woff2"); }
+
+:root {
+  --night: #0e141c;      /* the cover's lower field */
+  --sky: #1f2a38;        /* the cover's sky toward the ridge */
+  --paper: #f3eee4;      /* the title's ivory */
+  --mist: #b9c2cc;       /* the subtitle's grey */
+  --gold: #c9a45c;       /* the ground line */
+  --seam: #050608;       /* the coal seam */
+  --s1: #5b544d; --s2: #48413c; --s3: #36312d; --s4: #2a2725;
+}
+* { box-sizing: border-box; }
+html { background: var(--night); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background: linear-gradient(180deg, var(--night) 0%, var(--sky) 62%, var(--sky) 100%);
+  color: var(--paper);
+  font: 400 1.2rem/1.55 "Crimson Pro", Georgia, "Times New Roman", serif;
+  -webkit-font-smoothing: antialiased;
+}
+main {
+  flex: 1; width: 100%; max-width: 64rem; margin: 0 auto;
+  padding: clamp(2.5rem, 8vh, 6rem) 1.25rem 3rem;
+  display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); align-items: center;
+}
+.cover { margin: 0; }
+.cover img {
+  display: block; width: 100%; height: auto; border-radius: 2px;
+  box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, .45), 0 0 0 1px rgba(243, 238, 228, .06);
+}
+h1 {
+  margin: 0; font-weight: 400; letter-spacing: -.01em;
+  font-size: clamp(2.6rem, 6.4vw, 4.6rem); line-height: 1.02; text-wrap: balance;
+}
+.rule { width: 4.5rem; height: 2px; background: var(--gold); border: 0; margin: 1.6rem 0 1.4rem; }
+.sub { margin: 0; font-style: italic; }
+.sub .arc { display: block; font-size: clamp(1.45rem, 2.6vw, 1.9rem); line-height: 1.2; color: var(--paper); }
+.sub .rest { display: block; text-wrap: balance; margin-top: .35rem; font-size: clamp(1.05rem, 1.7vw, 1.2rem); color: var(--mist); }
+.by { margin: 2rem 0 0; font-size: .95rem; letter-spacing: .32em; color: var(--paper); }
+.status { margin: 2.4rem 0 0; max-width: 34rem; color: var(--mist); }
+.status strong { color: var(--paper); font-weight: 600; }
+
+/* The ground: the gold line and the strata beneath it, with the seam, as on the cover. */
+.ground { height: 7.5rem; border-top: 2px solid var(--gold);
+  background: linear-gradient(180deg, var(--s1) 0 18%, var(--s2) 18% 36%, var(--s3) 36% 52%, var(--seam) 52% 70%, var(--s4) 70% 100%); }
+footer { background: var(--s4); color: var(--mist); font-size: .95rem; }
+footer p { max-width: 64rem; margin: 0 auto; padding: 1rem 1.25rem 1.4rem; }
+
+@media (max-width: 46rem) {
+  main { grid-template-columns: 1fr; text-align: center; gap: 2.2rem; }
+  .cover { max-width: 14rem; margin: 0 auto; }
+  .rule { margin-left: auto; margin-right: auto; }
+  .status { margin-left: auto; margin-right: auto; }
+  .ground { height: 5rem; }
+}
+</style>
+</head>
+<body>
+<main>
+  <figure class="cover">
+    <img src="cover.jpg" width="640" height="1024" alt="The cover of We Share the Same Ground: a coal breaker and a data center at night on one ground line, with the coal seam in the strata below.">
+  </figure>
+  <div>
+    <h1>We Share the Same Ground</h1>
+    <hr class="rule">
+    <p class="sub"><span class="arc">From Coal to Data Centers</span><span class="rest">A Northeastern Pennsylvania Story of Governance and Values</span></p>
+    <p class="by">FRANK SINDACO</p>
+    <p class="status"><strong>Coming soon.</strong> This will be the book's home: where to find it, the figures behind it with their sources, and updates as the record changes.</p>
+  </div>
+</main>
+<div class="ground" aria-hidden="true"></div>
+<footer><p>&copy; 2026 Frank Sindaco</p></footer>
+</body>
+</html>
