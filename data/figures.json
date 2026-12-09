@@ -1,0 +1,135 @@
+{
+  "as_of": "The book as of November 2026",
+  "sources": {
+    "lodes": {"text": "U.S. Census Bureau, LEHD Origin Destination Employment Statistics (LODES), version 8: private jobs at the workplace, by census block", "url": "https://lehd.ces.census.gov/data/"},
+    "qcew": {"text": "U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages: private jobs and pay, county annual averages", "url": "https://www.bls.gov/cew/"},
+    "laus": {"text": "U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics: monthly county unemployment rates", "url": "https://www.bls.gov/lau/"},
+    "decennial": {"text": "U.S. Census Bureau, 2000 and 2010 Census (Summary Files 1 and 3), by census tract", "url": "https://www.census.gov/data/developers/data-sets/decennial-census.html"},
+    "dublin_licht": {"text": "Thomas Dublin and Walter Licht, The Face of Decline: The Pennsylvania Anthracite Region in the Twentieth Century (2005)"},
+    "longazel": {"text": "Jamie Longazel, Undocumented Fears: Immigration and the Politics of Divide and Conquer in Hazleton, Pennsylvania (2016)"},
+    "color_of_wealth": {"text": "Meizhu Lui, Barbara Robles, Betsy Leondar-Wright, Rose Brewer and Rebecca Adamson, The Color of Wealth: The Story Behind the U.S. Racial Wealth Divide (2006), citing Richard F. America, ed., The Wealth of Races (1990)"},
+    "measuringworth": {"text": "Samuel H. Williamson and Louis P. Cain, Measuring Slavery in 2020 Dollars, MeasuringWorth, giving Lee Soltow's share (15.9 percent of the 1860 total estate) and Roger Ransom and Richard Sutch's value of $3,059 million", "url": "https://www.measuringworth.com/slavery.php"},
+    "putnam": {"text": "Robert D. Putnam, Bowling Alone: The Collapse and Revival of American Community (2000)"},
+    "domhoff": {"text": "G. William Domhoff, Who Rules America? Challenges to Corporate and Class Dominance (2014)"},
+    "inst_coal": {"text": "The Institute for Public Policy and Economic Development, report on the economic impact of the decline of coal production in Northeastern Pennsylvania (executive summary)"},
+    "inst_tracker": {"text": "The Institute for Public Policy and Economic Development, Economy Tracker, first quarter 2024"},
+    "inst_opioid": {"text": "The Institute for Public Policy and Economic Development, An Examination of Opioid Drug Challenges and Resources in Lackawanna and Luzerne Counties (12 May 2016)"},
+    "inst_blight": {"text": "The Institute for Public Policy and Economic Development, Measuring the Economic Impact of Blight in Lackawanna and Luzerne Counties (2017), on 2015 American Community Survey data"},
+    "inst_dc": {"text": "The Institute for Public Policy and Economic Development, Exploring the Dynamics Surrounding Data Centers in Northeastern Pennsylvania (January 2026), page 52"},
+    "golackawanna": {"text": "Go Lackawanna, 96 Salem Twp. landowners complete historic 1,700 acre sale for major data center campus (March 2026)", "url": "https://golackawanna.com/news/51509/96-salem-twp-landowners-complete-historic-1700-acre-sale-for-major-data-center-campus/"},
+    "witf": {"text": "WITF, carrying Spotlight PA, Lawmakers up transparency for data centers, leave $2B tax exemption untouched in Pa. budget (21 July 2026)", "url": "https://www.witf.org/2026/07/21/lawmakers-up-transparency-for-data-centers-leave-2b-tax-exemption-untouched-in-pa-budget/"},
+    "newslab": {"text": "The News Lab at Penn State, What to know about Pa.'s data center tax exemption and the shifting attitudes surrounding it, as the Pennsylvania Capital-Star carries it (November 2026)", "url": "https://penncapital-star.com/?p=70267"},
+    "pa_program": {"text": "Pennsylvania Department of Revenue, Computer Data Center Equipment Exemption Program, program page", "url": "https://www.pa.gov/agencies/revenue/business-tax-credits-and-economic-development-programs/business-tax-credits-and-incentives/computer-data-center-equipment-program"},
+    "pa_guidelines": {"text": "Pennsylvania Department of Revenue, Computer Data Center Equipment Exemption Program, Program Guidelines (August 2026), section II", "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/incentivescreditsprograms/computerdatacenterequipprog/documents/computer_data_center_equip_exemption_program_guidelines.pdf"},
+    "naics518": {"text": "U.S. Census Bureau, North American Industry Classification System 2022, industry 518210", "url": "https://www.census.gov/naics/?input=518210&year=2022&details=518210"}
+  },
+  "hub": {
+    "lodes": {"text": "Where the jobs are, on NEPA Data", "url": "https://nepadata.com/places.html"},
+    "qcew": {"text": "Jobs by industry, on NEPA Data", "url": "https://nepadata.com/industries.html"},
+    "laus": {"text": "The economy over time, on NEPA Data", "url": "https://nepadata.com/economy.html"}
+  },
+  "chapters": [
+    {"n": 2, "title": "The Ground Today", "figures": [
+      {"id": "cores-and-townships", "figure": "24.6%", "label": "of private jobs lost by the three urban cores, 2002 to 2023",
+       "text": "Counting private jobs where people work, Scranton, Wilkes-Barre and Hazleton together lost 24.6 percent of their jobs from 2002 to 2023, falling from 73,885 to 55,688, while the ten counties gained 10.4 percent and their townships 51.9 percent. Hazle Township gained 9,336 jobs, more than any other municipality in the region, while the city of Hazleton lost 44.6 percent of its jobs.",
+       "caveat": "In 2012 the Census Bureau's files moved large job counts from the cities to neighbouring municipalities for one year. Leaving that year out, the cores lost 11.6 percent, the townships gained 37.8 percent and Hazle Township 8,128 jobs.",
+       "chart": {"kind": "change", "unit": "%", "title": "Change in private jobs, 2002 to 2023", "rows": [["The three urban cores", -24.6], ["The ten counties", 10.4], ["Their townships", 51.9]]},
+       "sources": ["lodes"], "computed": true, "hub": "lodes"},
+      {"id": "five-townships", "figure": "88%", "label": "of Luzerne County's township job gain went to five townships",
+       "text": "Counting private jobs where people work, Luzerne County's townships gained 28,654 jobs from 2002 to 2023, from 47,669 to 76,323. Five of them, Hazle, Plains, Pittston, Jenkins and Hanover townships, took 25,179 of that gain, 88 percent. The county's private jobs as a whole rose from 118,544 to 130,535.",
+       "sources": ["lodes"], "computed": true, "hub": "lodes"}
+    ]},
+    {"n": 3, "title": "How Ground Became Property", "figures": [
+      {"id": "1860-assets", "figure": "about 15%", "label": "of all privately owned assets in the United States in 1860 were enslaved people",
+       "text": "Before the Civil War, enslaved people made up about fifteen percent of all privately owned assets in the United States, valued at over $3 billion in 1860.",
+       "sources": ["color_of_wealth", "measuringworth"]}
+    ]},
+    {"n": 4, "title": "Coal", "figures": [
+      {"id": "coal-population", "figure": "50,000 to over 1,000,000", "label": "people in the anthracite region, 1820 to 1920",
+       "text": "Coal built the anthracite region, here the five counties of Carbon, Lackawanna, Luzerne, Northumberland and Schuylkill, from a sparsely settled place of about 50,000 residents in 1820 into a region of more than 750,000 by 1900 and more than a million by 1920. It grew fastest from the 1820s through the 1860s and again in the 1880s.",
+       "sources": ["dublin_licht"], "note": "Pages 18 and 31, and appendix 1."},
+      {"id": "company-towns", "figure": "about 1 in 3", "label": "anthracite miners lived in company towns in the early 1900s",
+       "text": "In the early 1900s around a third of the region's anthracite miners lived in company towns.",
+       "sources": ["inst_coal"]}
+    ]},
+    {"n": 5, "title": "The Long Decline", "figures": [
+      {"id": "mine-jobs", "figure": "75,231 to 2,258", "label": "anthracite mineworkers, 1950 to 1990",
+       "text": "In 1950 mining still employed 75,231 people in the anthracite region, more than 23 percent of its working men. By 1960 the count was 20,269; by 1970, 6,286; by 1980, 3,429; and by 1990, 2,258. Over the same forty years the five county region's population fell from 1,024,887 to 853,390, the share of its people under thirty fell from 55 to 40 percent, and the median age rose from 26 to 37.",
+       "chart": {"kind": "bars", "unit": "", "title": "Anthracite mineworkers", "rows": [["1950", 75231], ["1960", 20269], ["1970", 6286], ["1980", 3429], ["1990", 2258]]},
+       "sources": ["dublin_licht"], "note": "Appendix 1, tables 1 and 3."},
+      {"id": "hazleton-1955", "figure": "near 25%", "label": "unemployment in Hazleton in 1955",
+       "text": "By 1955, with unemployment near 25 percent, Hazleton was described as swiftly becoming a ghost town, in the history later published by its own development organization.",
+       "sources": ["longazel"], "note": "Citing the development organization's published history."},
+      {"id": "schuylkill-prisons", "figure": "1,248", "label": "workers at Schuylkill County's three prisons",
+       "text": "In 2002 Schuylkill County's development corporation counted some 1,248 workers at the county's three prisons, an annual payroll approaching $63 million and $5.5 million a year in purchases from local businesses. Eleven Pennsylvania counties had bid in a state competition to build prisons and lease them to the state; Frackville, in Schuylkill County, was one of four sites chosen.",
+       "sources": ["dublin_licht"], "note": "Citing the development corporation's newsletter of summer 2002."}
+    ]},
+    {"n": 6, "title": "The Tax Free Zones", "figures": [
+      {"id": "half-of-manufacturing", "figure": "more than half", "label": "of Luzerne County's manufacturing jobs lost since the late 1970s",
+       "text": "Luzerne County has lost more than half of its manufacturing jobs since the late 1970s.",
+       "sources": ["longazel"]},
+      {"id": "manufacturing-2002-2010", "figure": "15,741", "label": "manufacturing jobs lost in the ten counties, 2002 to 2010",
+       "text": "Counting all jobs where people work, the ten counties lost 15,741 manufacturing jobs between 2002 and 2010, from 66,385 to 50,644, and essentially none since: the count held near that level through 2023, when it stood at 52,085 and manufacturing was the region's second largest sector, narrowly ahead of retail at 51,305.",
+       "sources": ["lodes"], "computed": true, "hub": "lodes"},
+      {"id": "hazleton-tracts", "figure": "53%", "label": "of Luzerne County's Hispanic population growth, 2000 to 2010, in eight tracts in and around Hazleton",
+       "text": "Luzerne County's Hispanic population grew from 3,713 in 2000 (1.2 percent) to 21,491 in 2010 (6.7 percent), and eight census tracts in and around Hazleton took 53 percent of that growth. At the 2000 census, all eight tracts had median household incomes below the median of the county's tracts; their poverty rate was 14.8 percent against the county's 11.1; and more of their housing was rented (43.4 percent against 29.7) and vacant (11.6 percent against 9.7).",
+       "sources": ["decennial"], "computed": true}
+    ]},
+    {"n": 7, "title": "Warehouses, and Where the Jobs Went", "figures": [
+      {"id": "warehousing-luzerne", "figure": "1,246 to 13,602", "label": "warehousing and storage jobs in Luzerne County, 1990 to 2025",
+       "text": "In Luzerne County, warehousing and storage grew from 1,246 private jobs in 1990 to a peak of 14,780 in 2022, and held 13,602 in 2025: 81.4 percent of all the jobs that transportation and warehousing added there over those years. Its average pay, in 2024 dollars, was $46,963 in 1990 and $53,754 in 2025. In Lackawanna County it grew from 638 jobs to 5,310.",
+       "sources": ["qcew"], "computed": true, "hub": "qcew"},
+      {"id": "manufacturing-luzerne", "figure": "26,326 to 17,694", "label": "manufacturing jobs in Luzerne County, 1990 to 2025",
+       "text": "Manufacturing in Luzerne County lost 2,039 private jobs from 1990 to 2000 and 9,492 from 2000 to 2010, falling from 26,326 to 14,795, and regained 2,899 by 2025. The average pay of the jobs that remained rose, in 2024 dollars, from $50,101 in 1990 to $66,009 in 2025. In Lackawanna County manufacturing fell from 21,899 jobs in 1990 to 10,157 in 2025.",
+       "chart": {"kind": "pairs", "unit": "", "title": "Private jobs in Luzerne County", "cols": ["1990", "2025"], "rows": [["Manufacturing", 26326, 17694], ["Warehousing and storage", 1246, 13602]]},
+       "sources": ["qcew"], "computed": true, "hub": "qcew"},
+      {"id": "transport-luzerne", "figure": "4.83 times", "label": "growth of transportation and warehousing jobs in Luzerne County, 1990 to 2025",
+       "text": "Transportation and warehousing in Luzerne County grew 4.83 times from 1990 to 2025, from 3,966 private jobs to 19,148, its average pay in 2024 dollars from $46,873 to $53,452. In Lackawanna County the sector grew from 3,276 jobs to 7,611.",
+       "sources": ["qcew"], "computed": true, "hub": "qcew"},
+      {"id": "health-care", "figure": "13,486", "label": "health care and social assistance jobs added in the ten counties, 2002 to 2023",
+       "text": "Counting private jobs where people work, health care and social assistance, the region's largest sector every year since 2006, added 13,486 jobs from 2002 to 2023, from 55,510 to 68,996: the second largest gain of any sector, after transportation and warehousing.",
+       "sources": ["lodes"], "computed": true, "hub": "lodes"},
+      {"id": "unemployment-lows", "figure": "3.5% and 4.0%", "label": "the lowest unemployment rates in Lackawanna and Luzerne counties since 1990",
+       "text": "In April 2023 and April 2024 unemployment reached 3.5 percent in Lackawanna County and 4.0 percent in Luzerne County, the lowest monthly rates either county's series records since 1990.",
+       "caveat": "By July 2026 the rates stood at 4.3 and 5.0 percent.",
+       "sources": ["laus"], "computed": true, "hub": "laus"},
+      {"id": "jobs-projection", "figure": "25,891", "label": "jobs the region is projected to lose over ten years",
+       "text": "The Institute for Public Policy and Economic Development's projections, in the first quarter of 2024, put employment on course to contract by 25,891 jobs over the following ten years, mainly through retirements and population decline.",
+       "sources": ["inst_tracker"]},
+      {"id": "opioid-deaths", "figure": "47% and 33%", "label": "of overdose deaths from prescription painkillers in Lackawanna and Luzerne counties, against 25% statewide",
+       "text": "Prescription painkillers caused a disproportionate share of overdose deaths in the two counties: 47 percent in Lackawanna County and 33 percent in Luzerne, against 25 percent statewide.",
+       "sources": ["inst_opioid"]}
+    ]},
+    {"n": 8, "title": "Data Centers", "figures": [
+      {"id": "salem-sale", "figure": "1,700 acres", "label": "sold by 96 landowners in Salem Township for a data center campus",
+       "text": "In March 2026 the sale of about 1,700 acres in Salem Township, by 96 landowners, to a data center developer was reported complete, for more than $500 million, with a community benefit agreement of $9 million for the township and construction expected to begin in the fall of 2026.",
+       "sources": ["golackawanna"]},
+      {"id": "budget-2026", "figure": "$2 billion", "label": "the projected cost of the data center sales tax exemption by mid 2031",
+       "text": "Pennsylvania's budget of July 2026 requires data centers using more than 10 megawatts of electricity to disclose their energy and water use. It left in place the sales tax exemption for data center equipment, projected to cost the state $2 billion in tax revenue by mid 2031.",
+       "sources": ["witf"]},
+      {"id": "revenue-estimate", "figure": "nearly $1.9 billion", "label": "in state tax revenue over seven fiscal years, by the Department of Revenue's estimate",
+       "text": "A Department of Revenue report of February 2026 estimated that the state would lose nearly $1.9 billion in tax revenue over seven fiscal years, starting in 2024 to 2025, from the data center sales tax exemption. By November 2026, 16 data center facilities in development or operating held active certificates for it.",
+       "sources": ["newslab"]},
+      {"id": "one-building", "figure": "39.5 jobs", "label": "supported by a single 75 megawatt data center building, in a regional institute's model",
+       "text": "The Institute for Public Policy and Economic Development's study of January 2026 modeled a single 75 megawatt data center building as supporting 39.5 jobs in various sectors and $2.6 million a year in labor income.",
+       "sources": ["inst_dc"]}
+    ]},
+    {"n": 9, "title": "Why It Keeps Happening", "figures": [
+      {"id": "exemption-terms", "figure": "$75 million and 25 jobs", "label": "what the state's exemption asks of a data center, in a county of 250,000 people or fewer",
+       "text": "To keep the state's sales tax exemption, a data center must make at least $75 million of new investment and create 25 new jobs by the fourth anniversary of its certification, or $100 million and 45 jobs in a county of more than 250,000 people, and then pay at least $1 million a year in compensation. A center that falls short may lose its certification and have all or part of its benefits recaptured.",
+       "sources": ["pa_program", "pa_guidelines"]},
+      {"id": "naics-518", "figure": "923 to 168", "label": "data processing and hosting jobs in Luzerne County, 1990 to 2025",
+       "text": "Data processing, hosting and related services, the industry that includes renting space in data centers, held 923 private jobs in Luzerne County in 1990, peaked at 1,035 in 1991, fell to 95 in 2020 and 2021, and stood at 168 in 2025, under a fifth of its peak. Lackawanna County counted 10 such jobs in 2025.",
+       "caveat": "Whether the rise since 2021 includes any data center's workers, and in which industry such workers are counted, the files do not say.",
+       "sources": ["qcew", "naics518"], "computed": true, "hub": "qcew"},
+      {"id": "union-membership", "figure": "32.5% to 6.9%", "label": "union membership, from its national peak to the private sector in 2011",
+       "text": "Union membership in the United States fell from 32.5 percent of the workforce at its peak in the mid 1950s to 14.1 percent, as Robert Putnam reported in 2000, and by 2011 to 11.8 percent of employees, and 6.9 percent in the private sector.",
+       "sources": ["putnam", "domhoff"]}
+    ]},
+    {"n": 11, "title": "What It Would Take Here", "figures": [
+      {"id": "blight", "figure": "about $460 million", "label": "the value of Lackawanna and Luzerne counties' blighted homes, if occupied and in good repair",
+       "text": "The Institute for Public Policy and Economic Development's 2017 blight study put the potential value of the two counties' blighted homes, if occupied and in good repair, at about $460 million, $167.7 million in Lackawanna County and $292.9 million in Luzerne, and the county property tax they would then pay at roughly $3.2 million a year.",
+       "sources": ["inst_blight"]}
+    ]}
+  ]
+}
